@@ -1,0 +1,19 @@
+{
+  "_QPVersion": "1.0.0",
+  "name": "Colorama",
+  "id": "colorama",
+  "author": "cal117 (1.40.8 update)",
+  "version": "${version}",
+  "packageId": "com.beatgames.beatsaber",
+  "packageVersion": "1.40.8_7379",
+  "description": "Change the colours of the menu, combo, multiplier, energy bar and song progress bar.",
+  "dependencies": [],
+  "modFiles": [],
+  "lateModFiles": [
+    "libcolorama.so"
+  ],
+  "libraryFiles": [],
+  "fileCopies": [],
+  "copyExtensions": [],
+  "coverImage": "cover.png"
+}
