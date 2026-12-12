@@ -88,8 +88,8 @@ static GlobalNamespace::MenuLightsPresetSO* Tint(GlobalNamespace::MenuLightsPres
         pairs[i]->color = Col("menuLights");
     }
     tinted[preset] = copy;
-    tintedValues.push_back(copy.ptr());
-    return copy.ptr();
+    tintedValues.push_back(copy);
+    return copy;
 }
 
 MAKE_HOOK_MATCH(SetColorPreset, &GlobalNamespace::MenuLightsManager::SetColorPreset, void,
