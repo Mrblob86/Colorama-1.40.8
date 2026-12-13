@@ -1,4 +1,7 @@
-// Colorama for Quest 1.40.8 - based on Colorama by cal117 (GPL-2.0).
+// Colorama - originally by cal117 (GPL-2.0).
+// Modified in December 2026 by Mrblob86: rewritten for Beat Saber 1.40.8 on Quest.
+// This program is free software, licensed under the GNU General Public License, version 2
+// (see the LICENSE file). It comes with ABSOLUTELY NO WARRANTY.
 #include <algorithm>
 #include <cmath>
 #include <filesystem>
